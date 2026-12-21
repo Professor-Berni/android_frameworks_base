@@ -8982,10 +8982,10 @@ public class PackageManagerService extends IPackageManager.Stub
     private static native boolean isDebuggable();
 
     public static boolean isMicrogSigned(AndroidPackage p) {
-        if (!isDebuggable()) {
+/*        if (!isDebuggable()) {
             return false;
         }
-
+*/
         // Allowlist the following apps:
         // * com.android.vending - microG Companion
         // * com.google.android.gms - microG Services
